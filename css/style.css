@@ -1,0 +1,42 @@
+body {
+    min-height: 100vh;
+    background-color: #fff;
+    background-image: url('../images/bg_anime.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #212529;
+}
+
+.hidden{
+    opacity: 0;
+}
+
+.show{
+    opacity: 1;
+}
+
+
+.container-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pokemon-card{
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.pokemon-card .card-idPokemon {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.pokemon-card .card-title{
+    margin-bottom: 10px;
+}

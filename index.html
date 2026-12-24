@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon API</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- /*
+     1.- Mostrar la ficha del pokémon con la información más representativa. Para la elaboración de la ficha puede hacer uso de bootstrap, materialize o cualquier otra librería externa, en su defecto elaborarla nativamente con HTML y CSS.
+     2.- Colocar un botón para que despliegue más información detallada del pokémon (puede ser en un modal o una nueva página).
+     3.- Colocar un botón para añadir el pokemon a una tabla, si el usuario así lo desea, se generará una fila dinámicamente por cada criatura añadida (Un máximo de 6).  
+     4.- Sí el pokémon que se desea añadir ya existe en la tabla, éste  no se insertará -->
+		 
+		 <header>
+			<div class="container">
+				<div class="col-12 text-center mt-4 mb-4">
+					<img src="images/logo.png" alt="Logo Pokémon" class="img-fluid" style="max-width: 200px;">
+				</div>
+			</div>
+		 </header>
+
+
+    <div class="container">
+
+			<div class="row">
+				<div class="col-sm-12 col-lg-6">
+ 					<h1>Encuentra tu pokémon</h1>
+					<div class="input-group">
+							<input type="text" class="form-control" placeholder="Nombre o ID del pokémon" id="pokemonNameId">
+							<button class="btn btn-primary" type="button" id="searchButton">Buscar</button>
+					</div>
+				</div>
+				 <div class="col-sm-12 col-lg-6 text-center mt-4 mt-lg-0">
+						<div class="container-card hidden">
+                <div class="pokemon-card" style="width: 18rem;">
+                    <img src="..." class="card-img-top" alt="Pokemon Image" id="pokemonImage">
+                    <div class="card-body">
+                      <p class="card-idPokemon">0</p>
+                      <h5 class="card-title">Card title</h5>
+                      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#pokemonModal"> Ver más</button>
+                      <button class="addTable btn btn-secondary" id="addTable">Agregar</button>
+                    </div>
+                </div>
+						</div>
+
+						<div class="row" id="loading" style="display: none;">Cargando datos...</div>
+
+          </div>
+				</div>
+
+      
+        
+
+				<div class="row mt-4 container-table hidden">
+					<div class="col-12">
+							<table class="table table-dark table-striped">
+									<thead>
+											<tr>
+													<th>ID</th>
+													<th>Imagen</th>
+													<th>Nombre</th>
+											</tr>
+									</thead>
+									<tbody id="pokemonTableBody"></tbody>
+							</table>
+					</div>
+				</div>
+				<div id="pokemonMessage" class="alert position-fixed top-0 start-50 translate-middle-x mt-3"
+						style="display: none;">
+				</div>
+    </div>
+
+	l
+		</button>
+
+		<!-- Modal Pokemon -->
+		<div class="modal fade" id="pokemonModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header">
+						<h2 class="modal-title fs-5" id="exampleModalLabel">Nombre del Pokémon</h2>
+						<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+					</div>
+					<div class="modal-body">
+						<p>Tipo: <span id="pokemonType"></span></p>
+						<p>Altura: <span id="pokemonHeight"></span></p>
+						<p>Peso: <span id="pokemonWeight"></span></p>
+						<p>Experiencia base: <span id="pokemonBaseExperience"></span></p>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
